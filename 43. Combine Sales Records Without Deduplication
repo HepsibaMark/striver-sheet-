@@ -1,0 +1,6 @@
+select sale_id,sale_date,amount
+from DomesticSales
+union all
+select sale_id,sale_date,amount
+from InternationalSales
+order by sale_id,amount,sale_date;
