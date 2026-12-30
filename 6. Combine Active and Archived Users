@@ -1,0 +1,5 @@
+select user_id
+from ActiveUsers
+union
+select user_id
+from ArchivedUsers;
